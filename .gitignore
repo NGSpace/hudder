@@ -6,7 +6,7 @@
 remappedSrc/
 /tests/
 /config/
-.idea/
+out/
 
 # Ignore Gradle GUI config
 gradle-app.setting
@@ -30,3 +30,6 @@ gradle-app.setting
 **.launch
 /.settings/
 /mods/
+
+#IDEA
+.idea/
