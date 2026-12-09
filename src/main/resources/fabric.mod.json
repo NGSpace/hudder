@@ -33,7 +33,7 @@
 	],
 	"accessWidener" : "hudder.classtweaker",
 	"depends": {
-		"fabricloader": ">=0.14.0",
+		"fabricloader": "*",
 		"minecraft": ">26.3",
 		"fabric-api": "*"
 	},
